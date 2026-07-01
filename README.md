@@ -1,6 +1,6 @@
 # Labyrinx — Python Code Protection
 
-**Turn Python projects into protected, self-contained application folders. Seven layers of obfuscation. Native x64 compilation via Cython. No Python install required on the target machine.**
+**Turn Python projects into protected, self-contained application folders. Six layers of obfuscation. Native x64 compilation via Cython. No Python install required on the target machine.**
 
 [![Download](https://img.shields.io/badge/Download-Setup_(33_MB)-1e3a5f)](https://github.com/Labyrinx-dev/Labyrinx-dev.github.io/releases/download/v1.0/Labyrinx_setup.exe)
 [![Website](https://img.shields.io/badge/Website-labyrinx--dev.github.io-3b82f6)](https://labyrinx-dev.github.io)
